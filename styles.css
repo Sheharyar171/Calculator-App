@@ -1,0 +1,125 @@
+@font-face 
+{
+    font-family: "CustomFont";
+    src:url("Fonts/Martian_Mono/MartianMono-VariableFont_wdth\,wght.ttf")
+}
+@font-face 
+{
+    font-family: "CustomFont1";
+    src: url(Fonts/Lexend/Lexend-VariableFont_wght.ttf);
+}
+body
+{
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    text-align: center;
+    position: relative;
+    top:80px;
+    font-size: 20px;
+    font-weight: bolder;
+    font-family: "CustomFont";
+    background-color: azure;
+}
+h1
+{
+    font-family: "CustomFont1";
+    gap:10px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    background-color: rgb(243, 255, 71);
+    border-radius: 13px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.OutsideBody
+{
+    background-color: rgb(28, 28, 46);
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    border-radius:13px ;
+}
+.OutputScreen
+{
+    padding-left: 150px;
+    padding-right: 150px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    background-color: #a9e9b4;
+    border-radius:13px;
+}
+#Button01
+{
+    background-color: rgb(252, 255, 223);
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-radius:13px;
+}
+#Button02
+{
+    background-color:  rgb(252, 255, 223);
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-radius:13px;
+}
+#Button03
+{
+    background-color:  rgb(252, 255, 223);
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-radius:13px;
+}
+#Button04
+{
+    background-color:  rgb(223, 255, 255);
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-radius:13px;
+}
+#Divide
+{
+    background-color:  rgb(223, 255, 255);
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-radius:13px;
+}
+#Equal
+{
+    background-color: rgb(255, 211, 224);
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-radius:13px;
+}
+#Plus
+{
+    background-color: rgb(223, 255, 255);
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-radius:13px;
+}
+#Zero
+{
+    background-color:  rgb(252, 255, 223);
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-radius:13px;
+}
